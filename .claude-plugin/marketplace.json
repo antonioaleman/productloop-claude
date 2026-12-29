@@ -1,0 +1,17 @@
+{
+  "name": "productloop",
+  "description": "Productloop plugins for Claude: approved specs, product decisions and delivery reports.",
+  "owner": { "name": "Productloop", "url": "https://productloop.ai" },
+  "plugins": [
+    {
+      "name": "productloop",
+      "source": "./plugins/productloop",
+      "description": "Build from approved specs, check past decisions, and send feedback, questions and delivery reports to Productloop."
+    },
+    {
+      "name": "productloop-capture",
+      "source": "./plugins/productloop-capture",
+      "description": "Optional, Claude Code only: proposes the decisions of each finished session to Productloop, for human review."
+    }
+  ]
+}

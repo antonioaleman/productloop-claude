@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "productloop": {
+      "type": "http",
+      "url": "https://productloop.ai/api/public/mcp"
+    }
+  }
+}
