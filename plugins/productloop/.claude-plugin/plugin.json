@@ -1,7 +1,7 @@
 {
-  "name": "productloop",
-  "displayName": "Productloop",
-  "version": "1.0.0",
+  "name": "productloop-ai",
+  "displayName": "Productloop.ai",
+  "version": "1.0.1",
   "description": "Build from approved specs, check past product decisions, and send feedback, open questions and delivery reports back to your Productloop workspace.",
   "author": { "name": "Productloop", "url": "https://productloop.ai" },
   "homepage": "https://productloop.ai/en/integrations",
@@ -11,6 +11,5 @@
   "documentationUrl": "https://productloop.ai/en/integrations",
   "supportUrl": "https://productloop.ai/en",
   "privacyPolicyUrl": "https://productloop.ai/confidentialite",
-  "termsOfServiceUrl": "https://productloop.ai/conditions",
-  "network": { "hosts": ["productloop.ai", "app.productloop.ai"] }
+  "termsOfServiceUrl": "https://productloop.ai/conditions"
 }

@@ -4,7 +4,7 @@
   "owner": { "name": "Productloop", "url": "https://productloop.ai" },
   "plugins": [
     {
-      "name": "productloop",
+      "name": "productloop-ai",
       "source": "./plugins/productloop",
       "description": "Build from approved specs, check past decisions, and send feedback, questions and delivery reports to Productloop."
     },

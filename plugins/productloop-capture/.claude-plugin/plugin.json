@@ -1,11 +1,10 @@
 {
   "name": "productloop-capture",
   "displayName": "Productloop Capture",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Optional, Claude Code only: when a session ends, extracts its decisions and open questions on your machine and sends only those short candidates to Productloop for review.",
   "author": { "name": "Productloop", "url": "https://productloop.ai" },
   "homepage": "https://productloop.ai/transparence",
   "license": "MIT",
-  "privacyPolicyUrl": "https://productloop.ai/confidentialite",
-  "network": { "hosts": ["app.productloop.ai"] }
+  "privacyPolicyUrl": "https://productloop.ai/confidentialite"
 }

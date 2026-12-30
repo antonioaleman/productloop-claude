@@ -1,6 +1,6 @@
 # Productloop Capture for Claude Code
 
-Optional companion of the `productloop` plugin, for Claude Code only. It proposes the decisions of your finished sessions to Productloop. A person reviews them before they count.
+Optional companion of the `productloop-ai` plugin, for Claude Code only. It proposes the decisions of your finished sessions to Productloop. A person reviews them before they count.
 
 ## What it runs and sends
 

@@ -20,7 +20,7 @@ Claude shows you what it is about to send before it adds anything to Productloop
 
 ## Connect
 
-1. Install the plugin. In Claude Code: `/plugin marketplace add antonioaleman/productloop-claude`, then `/plugin install productloop@productloop`.
+1. Install the plugin. In Claude Code: `/plugin marketplace add antonioaleman/productloop-claude`, then `/plugin install productloop-ai@productloop`.
 2. Connect the Productloop connector. In Claude Code, run `/mcp`, choose `productloop` and sign in.
 3. On the Productloop page, choose the workspace and what Claude may do: read only, or read and add.
 
@@ -31,6 +31,8 @@ Not an admin? Ask one to create a token for you in Productloop, under Settings, 
 ```
 claude mcp add --transport http productloop https://productloop.ai/api/public/mcp --header "Authorization: Bearer <your token>"
 ```
+
+Installed it as `productloop`, before 1.0.1? Run `/plugin uninstall productloop@productloop`, then install `productloop-ai@productloop`.
 
 Coming from version 0.1? Automatic capture at the end of a session, and `backfill`, are now in a separate plugin: `/plugin install productloop-capture@productloop`.
 

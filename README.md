@@ -7,7 +7,7 @@ Two plugins, one marketplace:
 
 ```
 /plugin marketplace add antonioaleman/productloop-claude
-/plugin install productloop@productloop
+/plugin install productloop-ai@productloop
 ```
 
 Then run `/mcp` and sign in to Productloop. You need to be an admin of a workspace on Pro, or on the free Pro trial.
