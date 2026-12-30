@@ -1,9 +1,9 @@
 {
   "name": "productloop-ai",
   "displayName": "Productloop.ai",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build from approved specs, check past product decisions, and send feedback, open questions and delivery reports back to your Productloop workspace.",
-  "author": { "name": "Productloop", "url": "https://productloop.ai" },
+  "author": { "name": "Cliento inc.", "url": "https://productloop.ai" },
   "homepage": "https://productloop.ai/en/integrations",
   "license": "MIT",
   "keywords": ["product-management", "prd", "spec", "decision-log", "acceptance-criteria", "mcp"],
