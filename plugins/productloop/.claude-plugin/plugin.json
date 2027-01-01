@@ -1,8 +1,8 @@
 {
   "name": "productloop-ai",
   "displayName": "Productloop.ai",
-  "version": "1.0.2",
-  "description": "Build from approved specs, check past product decisions, and send feedback, open questions and delivery reports back to your Productloop workspace.",
+  "version": "1.0.3",
+  "description": "Build from approved specs, check past product decisions, and send feedback, open questions and delivery reports back to your Productloop workspace. Answers to questions asked to the whole Decision Log are written by another AI model, run by OpenAI, not by Claude.",
   "author": { "name": "Cliento inc.", "url": "https://productloop.ai" },
   "homepage": "https://productloop.ai/en/integrations",
   "license": "MIT",
@@ -10,6 +10,6 @@
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://productloop.ai/en/integrations",
   "supportUrl": "https://productloop.ai/en",
-  "privacyPolicyUrl": "https://productloop.ai/confidentialite",
-  "termsOfServiceUrl": "https://productloop.ai/conditions"
+  "privacyPolicyUrl": "https://productloop.ai/en/privacy",
+  "termsOfServiceUrl": "https://productloop.ai/en/terms"
 }

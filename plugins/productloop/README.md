@@ -26,15 +26,15 @@ Claude shows you what it is about to send before it adds anything to Productloop
 
 You need to be an admin of a Productloop workspace on Pro, or on the free Pro trial. There is no token to copy.
 
-Not an admin? Ask one to create a token for you in Productloop, under Settings, MCP. Then add the server yourself, and the skills use it:
+## Another AI model writes some answers
 
-```
-claude mcp add --transport http productloop https://productloop.ai/api/public/mcp --header "Authorization: Bearer <your token>"
-```
+One tool, `decision_log_ask`, does not return stored text: another AI model writes its answer, not Claude. The `check-decisions` skill uses it for questions that cover the whole workspace, such as "Why did we drop PDF export?".
 
-Installed it as `productloop`, before 1.0.1? Run `/plugin uninstall productloop@productloop`, then install `productloop-ai@productloop`.
+- Who runs the model: OpenAI. Productloop, operated by Cliento inc., calls it through Lovable's AI gateway.
+- What it receives: your question and the matching passages from your workspace (decisions, approved deliverables and customer quotes), with their dates, the name recorded as author of a quote, and the Loop they come from.
+- What you get: a short answer with its citations, which Claude then shows you.
 
-Coming from version 0.1? Automatic capture at the end of a session, and `backfill`, are now in a separate plugin: `/plugin install productloop-capture@productloop`.
+The 14 other tools read or save records in Productloop, without calling an AI model. The deliverables they return may have been drafted with AI in Productloop (models from OpenAI, Anthropic or Google); a person approves each final version.
 
 ## What it sends and where
 
@@ -43,8 +43,4 @@ Coming from version 0.1? Automatic capture at the end of a session, and `backfil
 - It does not read your other conversations or Claude's memory.
 - Productloop logs every call. You can disconnect at any time in Productloop, under Settings, MCP.
 
-[Privacy policy](https://productloop.ai/confidentialite) · [Terms](https://productloop.ai/conditions) · Support: antonio@productloop.ai
-
-## No Productloop account?
-
-Our free [PRD and Spec Brief templates](https://github.com/antonioaleman/prd-spec-templates) work without one.
+[Privacy policy](https://productloop.ai/en/privacy) · [Terms](https://productloop.ai/en/terms) · Support: antonio@productloop.ai
